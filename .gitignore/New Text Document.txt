@@ -1,0 +1,20 @@
+# Build outputs
+bin/
+obj/
+
+# Visual Studio
+.vs/
+*.vsix
+*.user
+*.suo
+*.cache/
+
+# SQL / VS index junk
+FileContentIndex/
+*.vsidx
+
+# Logs
+*.log
+
+# Local secrets / settings (keep only in Development)
+appsettings.Development.json
